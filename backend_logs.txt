@@ -1,0 +1,57 @@
+gradiora-backend  | INFO:     Started server process [1]
+gradiora-backend  | INFO:     Waiting for application startup.
+gradiora-backend  | INFO:     Application startup complete.
+gradiora-backend  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+gradiora-backend  | INFO:     127.0.0.1:57474 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:51886 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:41738 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:44326 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:53824 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:60286 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     Shutting down
+gradiora-backend  | INFO:     Waiting for application shutdown.
+gradiora-backend  | INFO:     Application shutdown complete.
+gradiora-backend  | INFO:     Finished server process [1]
+gradiora-backend  | INFO:     Started server process [1]
+gradiora-backend  | INFO:     Waiting for application startup.
+gradiora-backend  | INFO:     Application startup complete.
+gradiora-backend  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+gradiora-backend  | INFO:     127.0.0.1:60118 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:50078 - "OPTIONS /api/v1/dashboard/student HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:50078 - "GET /api/v1/dashboard/student HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:59268 - "OPTIONS /api/v1/academic/survey/emotional HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:59268 - "POST /api/v1/academic/survey/emotional HTTP/1.1" 403 Forbidden
+gradiora-backend  | INFO:     172.18.0.1:49460 - "GET / HTTP/1.1" 404 Not Found
+gradiora-backend  | INFO:     127.0.0.1:41688 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:40496 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:33536 - "OPTIONS /api/v1/auth/login HTTP/1.1" 400 Bad Request
+gradiora-backend  | INFO:     127.0.0.1:38002 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:39978 - "OPTIONS /api/v1/auth/login HTTP/1.1" 400 Bad Request
+gradiora-backend  | INFO:     172.18.0.1:41266 - "OPTIONS /api/v1/auth/login HTTP/1.1" 400 Bad Request
+gradiora-backend  | INFO:     127.0.0.1:34138 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:41268 - "OPTIONS /api/v1/auth/login HTTP/1.1" 400 Bad Request
+gradiora-backend  | INFO:     172.18.0.1:40020 - "OPTIONS /api/v1/auth/login HTTP/1.1" 400 Bad Request
+gradiora-backend  | INFO:     127.0.0.1:52740 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     172.18.0.1:50380 - "GET / HTTP/1.1" 404 Not Found
+gradiora-backend  | INFO:     127.0.0.1:54808 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:48028 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:60420 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:49658 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:33050 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:45758 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:34024 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:52432 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:38814 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:40800 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:41014 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:54434 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:51674 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:34124 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:36472 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:33686 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:44634 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:37218 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:43996 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:46830 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:47678 - "GET /api/health HTTP/1.1" 200 OK
+gradiora-backend  | INFO:     127.0.0.1:59306 - "GET /api/health HTTP/1.1" 200 OK

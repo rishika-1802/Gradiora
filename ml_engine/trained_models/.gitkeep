@@ -1,0 +1,2 @@
+# This directory holds trained ML models
+# .joblib files are generated during model training

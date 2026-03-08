@@ -1,0 +1,5 @@
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS                      PORTS                                         NAMES
+bfd6de309790   gradiora-frontend    "docker-entrypoint.s…"   18 minutes ago   Up 18 minutes (unhealthy)   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp   gradiora-frontend
+56f031575ce6   gradiora-backend     "uvicorn app.main:ap…"   18 minutes ago   Up 14 minutes (healthy)     0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp   gradiora-backend
+2c43b755c0f9   nginx:alpine         "/docker-entrypoint.…"   13 hours ago     Up 35 minutes               0.0.0.0:80->80/tcp, [::]:80->80/tcp           gradiora-nginx
+24a53f2367d5   postgres:16-alpine   "docker-entrypoint.s…"   13 hours ago     Up 35 minutes (healthy)     0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp   gradiora-db
