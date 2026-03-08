@@ -17,8 +17,8 @@ Thank you for your interest in contributing to Gradiora! This document provides 
 
 ```bash
 # 1. Fork and clone
-git clone https://github.com/your-username/gradiora.git
-cd gradiora
+git clone https://github.com/rishika-1802/Gradiora
+cd Gradiora
 
 # 2. Backend setup
 cd backend
