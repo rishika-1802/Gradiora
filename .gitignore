@@ -54,3 +54,6 @@ logs/
 
 # PDF output
 backend/generated_pdfs/
+
+# Documentation
+docs/

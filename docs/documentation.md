@@ -603,7 +603,7 @@ Gradiora is the first student success platform built with a **zero-error deploym
 
 ### A. System Verification Protocol Summary
 
-Gradiora operates under a rigorous autonomous verification and repair protocol. The system must satisfy **all** of the following conditions before any deployment:
+Gradiora operates under a rigorous continuous verification protocol. The system must satisfy **all** of the following conditions before any deployment:
 
 | # | Condition |
 |---|---|
@@ -618,24 +618,7 @@ Gradiora operates under a rigorous autonomous verification and repair protocol. 
 | 9 | All modules interoperate without runtime exceptions |
 | 10 | Documentation and environment configuration are complete |
 
-### B. Agent Operation Protocol Summary
 
-The development agent governing Gradiora's construction operates a continuous verification loop covering:
-
-- Codebase structure scanning  
-- Dependency and environment validation  
-- Static code analysis (pylint, flake8, mypy, eslint)  
-- Reference integrity checking  
-- Database schema validation and migration verification  
-- API contract validation with authentication checks  
-- AI model pipeline validation including SHAP and leakage detection  
-- Build execution and runtime testing  
-- Automated test generation and execution  
-- Security audit  
-- Performance validation  
-- Deployment simulation  
-- Observability and logging validation  
-- Documentation completeness verification  
 
 ### C. Error Handling Principles
 
@@ -661,9 +644,6 @@ The final production deployment of Gradiora must support:
 
 | Document | Description |
 |---|---|
-| `docs/instructions.md` | Autonomous Codebase Verification, Repair, and Deployment Protocol |
-| `docs/documentation_instructions.md` | Startup / Project Documentation Template and Generation Instructions |
-| `docs/application_prompt.txt` | Application configuration and prompt reference |
 
 ---
 

@@ -1,0 +1,123 @@
+﻿Collecting fastapi==0.115.6 (from -r requirements.txt (line 2))
+  Using cached fastapi-0.115.6-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.34.0 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 3))
+  Using cached uvicorn-0.34.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting python-multipart==0.0.20 (from -r requirements.txt (line 4))
+  Using cached python_multipart-0.0.20-py3-none-any.whl.metadata (1.8 kB)
+Collecting sqlalchemy==2.0.36 (from sqlalchemy[asyncio]==2.0.36->-r requirements.txt (line 7))
+  Using cached SQLAlchemy-2.0.36-py3-none-any.whl.metadata (9.7 kB)
+Collecting asyncpg==0.30.0 (from -r requirements.txt (line 8))
+  Using cached asyncpg-0.30.0.tar.gz (957 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting alembic==1.14.1 (from -r requirements.txt (line 9))
+  Using cached alembic-1.14.1-py3-none-any.whl.metadata (7.4 kB)
+Collecting psycopg2-binary==2.9.10 (from -r requirements.txt (line 10))
+  Using cached psycopg2-binary-2.9.10.tar.gz (385 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+pip :   error: 
+subprocess-exited-with-error
+At line:1 char:139
++ ... tivate.ps1; pip install -r 
+requirements.txt > install_output.txt 
+2>&1 ...
++                 ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpec 
+   ified: (  error: subprocess-exite  
+  d-with-error:String) [], RemoteEx   
+ ception
+    + FullyQualifiedErrorId : NativeC 
+   ommandError
+ 
+  
+  Getting requirements to build wheel 
+did not run successfully.
+  exit code: 1
+  
+  [34 lines of output]
+  C:\Users\B.S RISHIKA\AppData\Local\T
+emp\pip-build-env-x7fy5pic\overlay\Lib
+\site-packages\setuptools\dist.py:765:
+ SetuptoolsDeprecationWarning: 
+License classifiers are deprecated.
+  !!
+  
+          ****************************
+**************************************
+**************
+          Please consider removing 
+the following classifiers in favor of 
+a SPDX license expression:
+  
+          License :: OSI Approved :: 
+GNU Library or Lesser General Public 
+License (LGPL)
+  
+          See https://packaging.python
+.org/en/latest/guides/writing-pyprojec
+t-toml/#license for details.
+          ****************************
+**************************************
+**************
+  
+  !!
+    
+self._finalize_license_expression()
+  running egg_info
+  writing 
+psycopg2_binary.egg-info\PKG-INFO
+  writing dependency_links to psycopg2
+_binary.egg-info\dependency_links.txt
+  writing top-level names to 
+psycopg2_binary.egg-info\top_level.txt
+  
+  Error: pg_config executable not 
+found.
+  
+  pg_config is required to build 
+psycopg2 from source.  Please add the 
+directory
+  containing pg_config to the $PATH 
+or specify the full executable path 
+with the
+  option:
+  
+      python setup.py build_ext 
+--pg-config /path/to/pg_config build 
+...
+  
+  or with the pg_config option in 
+'setup.cfg'.
+  
+  If you prefer to avoid building 
+psycopg2 from source, please install 
+the PyPI
+  'psycopg2-binary' package instead.
+  
+  For further information please 
+check the 'doc/src/install.rst' file 
+(also at
+  <https://www.psycopg.org/docs/instal
+l.html>).
+  
+  [end of output]
+  
+  note: This error originates from a 
+subprocess, and is likely not a 
+problem with pip.
+
+[notice] A new release of pip is 
+available: 25.3 -> 26.0.1
+[notice] To update, run: python.exe 
+-m pip install --upgrade pip
+ERROR: Failed to build 
+'psycopg2-binary' when getting 
+requirements to build wheel

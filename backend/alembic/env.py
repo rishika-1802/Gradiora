@@ -20,7 +20,7 @@ settings = get_settings()
 # Override URL from settings
 config.set_main_option(
     "sqlalchemy.url",
-    settings.database_url.replace("+asyncpg", "")  # Use sync driver for Alembic
+    settings.database_url.replace("+asyncpg", "+psycopg")  # Use sync driver for Alembic
 )
 
 if config.config_file_name is not None:
