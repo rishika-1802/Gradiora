@@ -1,0 +1,60 @@
+
+E:\Gradiora\frontend\src\app\dashboard\student\page.js
+  19:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  17 |         const parsed = JSON.parse(stored);
+  18 |         if (parsed.role !== 'student') { router.push('/login'); return; }
+> 19 |         setUser(parsed);
+     |         ^^^^^^^ Avoid calling setState() directly within an effect
+  20 |
+  21 |         api.getStudentDashboard()
+  22 |             .then(setData)  react-hooks/set-state-in-effect
+
+E:\Gradiora\frontend\src\app\layout.js
+  14:9  warning  Custom fonts not added in `pages/_document.js` will only load for a single page. This is discouraged. See: https://nextjs.org/docs/messages/no-page-custom-font  @next/next/no-page-custom-font
+
+E:\Gradiora\frontend\src\app\page.js
+  11:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+   9 |
+  10 |   useEffect(() => {
+> 11 |     setMounted(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  12 |     const token = localStorage.getItem('gradiora_token');
+  13 |     const user = localStorage.getItem('gradiora_user');
+  14 |     if (token && user) {  react-hooks/set-state-in-effect
+
+E:\Gradiora\frontend\src\app\transparency\page.js
+  6:45  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages  @next/next/no-html-link-for-pages
+
+E:\Gradiora\frontend\src\lib\auth.js
+  16:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  14 |         const token = localStorage.getItem('gradiora_token');
+  15 |         if (stored && token) {
+> 16 |             setUser(JSON.parse(stored));
+     |             ^^^^^^^ Avoid calling setState() directly within an effect
+  17 |             api.token = token;
+  18 |         }
+  19 |         setLoading(false);  react-hooks/set-state-in-effect
+
+✖ 5 problems (4 errors, 1 warning)
+
