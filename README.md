@@ -64,7 +64,7 @@ Gradiora is a production-ready, institutional SaaS platform that detects student
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-org/gradiora.git
+git clone https://github.com/rishika-1802/Gradiora
 cd gradiora
 
 # Copy environment config
